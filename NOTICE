@@ -1,0 +1,9 @@
+Brain Simulation
+Copyright 2026 ZERODAY TECHNOLOGIES S.R.L.
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The 3D brain model, assets/models/brain.bin, is not covered by that license.
+It is derived from BodyParts3D, (c) The Database Center for Life Science, and is
+distributed under the Creative Commons Attribution-Share Alike 2.1 Japan license.
+See assets/models/ATTRIBUTION.md.

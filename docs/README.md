@@ -105,3 +105,10 @@ memory is re-embedded at the next start (D-39). The shipped probes.json is retra
 `dotnet run --project tools/ProbeTrainer`.
 
 Open questions are listed at the end of [decisions.md](decisions.md).
+
+## License
+
+The code and docs are licensed under the [Apache License 2.0](../LICENSE), copyright
+ZERODAY TECHNOLOGIES S.R.L. The 3D brain model (`assets/models/brain.bin`) is the exception:
+it is derived from BodyParts3D and stays under CC BY-SA 2.1 JP, see
+[ATTRIBUTION.md](../assets/models/ATTRIBUTION.md) and [NOTICE](../NOTICE).
